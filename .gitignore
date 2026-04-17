@@ -23,6 +23,8 @@ iDontNeedEm/
 *.swp
 *.swo
 *~
+ddsdsdsdsoutpu/
+
 
 # Python scripts to exclude from repo
 
@@ -32,9 +34,7 @@ iDontNeedEm/
 *.rar
 
 # Image processing outputs
-Output/
-demo_output/
-results/
+
 logs/
 *.log
 
