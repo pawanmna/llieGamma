@@ -1,9 +1,7 @@
 # Low_Light_Pattern_Recognition
 
-"[Low-Light Image Enhancement Using Gamma Correction Prior in Mixed Color Spaces](https://doi.org/10.1016/j.patcog.2023.110001)," Pattern Recognition
-[Jong Ju Jeon](https://github.com/TripleJ2543)(triplej@pusan.ac.kr), Jun Young Park(jyp9917140@pusan.ac.kr), Il Kyu Eom*(ikeom@pusan.ac.kr)(https://sites.google.com/view/ispl-pnu)   
-
-[Site](https://sites.google.com/view/ispl-pnu), [Paper](https://doi.org/10.1016/j.patcog.2023.110001)
+Phase 1: https://drive.google.com/file/d/1htC7YPrdNjVtcva0ups6SKuH-_D4Mwtp/view?usp=sharing
+Phase 2: https://drive.google.com/file/d/1v6hN-xyHY4lUdISCKMjh6Tx6ZjZ76BLO/view?usp=sharing
 
 
 ### Requirements ###
